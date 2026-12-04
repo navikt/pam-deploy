@@ -1,4 +1,4 @@
-FROM cgr.dev/chainguard/go:latest-dev@sha256:7eab491a43f13b09db2c89c0b0e949323aa3c53caa19c8217c8d597345b134b7 AS build
+FROM cgr.dev/chainguard/go:latest-dev@sha256:9b7f81f9d877d6d89ba3389359b8763f0b2adbe0744b651804a9a27bb4ab4099 AS build
 
 WORKDIR /app
 
@@ -11,7 +11,7 @@ COPY *.go ./
 RUN go build -o /naisparser
 
 
-FROM cgr.dev/chainguard/wolfi-base@sha256:37b0731176b66bf79b928f00b7f0c650d18c633a862ac6b131eef58d2072e709
+FROM cgr.dev/chainguard/wolfi-base@sha256:2e22ccbdda930c47e6b315a6a41a7480c595fc0a0ddfadda0fad58b1edb86e54
 
 RUN apk add --no-cache bash curl jq sed git tzdata
 
