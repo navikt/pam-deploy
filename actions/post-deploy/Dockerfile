@@ -1,4 +1,4 @@
-FROM cgr.dev/chainguard/wolfi-base@sha256:1fd3cdb8fe2043bea347fdd4be67e8191a5c4004a1325266c61ecf1ca2dc91fa
+FROM cgr.dev/chainguard/wolfi-base@sha256:3a97cc2ccbb589a53d256882949da5ec51d043b5c832c8ceeea7e48c732a00ee
 
 RUN apk add --no-cache bash curl jq sed git tzdata
 
