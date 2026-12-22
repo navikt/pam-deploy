@@ -10,7 +10,7 @@ name: trivy-scan
 #     workflow_dispatch:
 #   jobs:
 #     scan:
-#       uses: navikt/pam-deploy/.github/workflows/trivy.yml@v9
+#       uses: navikt/pam-deploy/.github/workflows/trivy.yml@v10
 #       permissions:
 #         contents: read
 #         id-token: write
