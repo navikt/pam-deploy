@@ -39,7 +39,7 @@ jobs:
       id-token: write
       security-events: write
       actions: read
-    uses: navikt/pam-deploy/.github/workflows/build-deploy.yml@v9
+    uses: navikt/pam-deploy/.github/workflows/build-deploy.yml@v10
     # (optional) secrets to build the app
     secrets:
       READER_TOKEN: ${{ secrets.READER_TOKEN }}
@@ -90,7 +90,7 @@ jobs:
       fail-fast: false
       matrix:
         app: [app-a, app-b]
-    uses: navikt/pam-deploy/.github/workflows/build-deploy.yml@v9
+    uses: navikt/pam-deploy/.github/workflows/build-deploy.yml@v10
     with:
       working_directory: ${{ matrix.app }}
 ```
